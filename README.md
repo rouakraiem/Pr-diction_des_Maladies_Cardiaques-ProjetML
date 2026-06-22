@@ -37,13 +37,11 @@ ML-Project/
 │   ├── draft_models.ipynb                     # Brouillon — Expérimentations modèles
 │   └── Prédiction_des_Maladies_Cardiaques.ipynb # ✅ Notebook final soigné
 │
-├── presentation/
-│   └── Heart_Disease_ML_Presentation.pptx     # Présentation soutenance (8 slides)
+=
 │
 ├── data/
 │   └── heart.csv                              # Dataset Heart Disease UCI
 │
-├── Cahier_des_Charges.md                      # Spécifications du projet
 ├── README.md                                  # Ce fichier
 └── requirements.txt                           # Dépendances Python
 ```
