@@ -37,7 +37,6 @@ ML-Project/
 │   ├── draft_models.ipynb                     # Brouillon — Expérimentations modèles
 │   └── Prédiction_des_Maladies_Cardiaques.ipynb # ✅ Notebook final soigné
 │
-=
 │
 ├── data/
 │   └── heart.csv                              # Dataset Heart Disease UCI
